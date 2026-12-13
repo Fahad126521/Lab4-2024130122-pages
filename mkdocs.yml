@@ -1,0 +1,12 @@
+site_name: ALKHANFARI FAHAD 的个人主页
+site_url: https://fahad126521.github.io/Lab4-2024130122-pages/
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+nav:
+  - 首页: index.md
+  - 科研经历: research.md
+  - 项目经历: projects.md
+  - 专业技能: skills.md
